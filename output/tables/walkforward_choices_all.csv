@@ -1,0 +1,541 @@
+window,criterion,year,entry,exit
+Expanding from 1990,Sharpe,2000,13.5,23.5
+Expanding from 1990,Calmar,2000,15.0,23.5
+Expanding from 1990,Ulcer performance index,2000,13.5,24.0
+Expanding from 1990,Return / CDaR95,2000,15.0,23.5
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2000,30.0,45.0
+Expanding from 1990,Sharpe,2001,13.5,23.5
+Expanding from 1990,Calmar,2001,15.0,23.5
+Expanding from 1990,Ulcer performance index,2001,13.5,24.0
+Expanding from 1990,Return / CDaR95,2001,15.0,23.5
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2001,30.0,45.0
+Expanding from 1990,Sharpe,2002,13.5,23.5
+Expanding from 1990,Calmar,2002,15.0,23.5
+Expanding from 1990,Ulcer performance index,2002,13.5,24.0
+Expanding from 1990,Return / CDaR95,2002,15.0,23.5
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2002,16.0,45.0
+Expanding from 1990,Sharpe,2003,13.5,23.5
+Expanding from 1990,Calmar,2003,15.0,23.5
+Expanding from 1990,Ulcer performance index,2003,13.5,24.0
+Expanding from 1990,Return / CDaR95,2003,15.0,23.5
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2003,16.0,45.0
+Expanding from 1990,Sharpe,2004,13.5,23.5
+Expanding from 1990,Calmar,2004,15.5,23.5
+Expanding from 1990,Ulcer performance index,2004,13.5,24.0
+Expanding from 1990,Return / CDaR95,2004,15.0,23.5
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2004,16.5,45.0
+Expanding from 1990,Sharpe,2005,13.5,23.5
+Expanding from 1990,Calmar,2005,15.5,23.5
+Expanding from 1990,Ulcer performance index,2005,13.5,24.0
+Expanding from 1990,Return / CDaR95,2005,13.5,24.5
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2005,16.5,45.0
+Expanding from 1990,Sharpe,2006,13.5,23.5
+Expanding from 1990,Calmar,2006,15.5,23.5
+Expanding from 1990,Ulcer performance index,2006,13.5,24.0
+Expanding from 1990,Return / CDaR95,2006,15.0,23.5
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2006,16.5,45.0
+Expanding from 1990,Sharpe,2007,13.5,24.0
+Expanding from 1990,Calmar,2007,15.5,23.5
+Expanding from 1990,Ulcer performance index,2007,13.5,24.5
+Expanding from 1990,Return / CDaR95,2007,13.5,25.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2007,16.5,45.0
+Expanding from 1990,Sharpe,2008,13.5,23.5
+Expanding from 1990,Calmar,2008,15.0,23.5
+Expanding from 1990,Ulcer performance index,2008,13.5,24.5
+Expanding from 1990,Return / CDaR95,2008,13.5,25.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2008,16.5,45.0
+Expanding from 1990,Sharpe,2009,13.5,23.5
+Expanding from 1990,Calmar,2009,15.0,23.5
+Expanding from 1990,Ulcer performance index,2009,13.5,24.0
+Expanding from 1990,Return / CDaR95,2009,13.5,25.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2009,15.0,23.5
+Expanding from 1990,Sharpe,2010,13.5,23.5
+Expanding from 1990,Calmar,2010,15.0,23.5
+Expanding from 1990,Ulcer performance index,2010,13.5,24.0
+Expanding from 1990,Return / CDaR95,2010,13.5,25.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2010,15.0,23.5
+Expanding from 1990,Sharpe,2011,13.5,23.5
+Expanding from 1990,Calmar,2011,15.0,23.5
+Expanding from 1990,Ulcer performance index,2011,13.5,24.0
+Expanding from 1990,Return / CDaR95,2011,13.5,25.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2011,15.0,23.5
+Expanding from 1990,Sharpe,2012,13.5,23.5
+Expanding from 1990,Calmar,2012,15.0,23.5
+Expanding from 1990,Ulcer performance index,2012,13.5,24.0
+Expanding from 1990,Return / CDaR95,2012,13.5,25.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2012,15.0,23.5
+Expanding from 1990,Sharpe,2013,13.0,24.0
+Expanding from 1990,Calmar,2013,13.0,24.5
+Expanding from 1990,Ulcer performance index,2013,13.0,24.0
+Expanding from 1990,Return / CDaR95,2013,13.0,25.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2013,15.0,23.5
+Expanding from 1990,Sharpe,2014,13.5,24.0
+Expanding from 1990,Calmar,2014,13.0,24.5
+Expanding from 1990,Ulcer performance index,2014,13.0,24.0
+Expanding from 1990,Return / CDaR95,2014,13.0,25.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2014,15.0,24.0
+Expanding from 1990,Sharpe,2015,13.5,27.5
+Expanding from 1990,Calmar,2015,13.5,24.0
+Expanding from 1990,Ulcer performance index,2015,13.5,24.0
+Expanding from 1990,Return / CDaR95,2015,13.5,27.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2015,14.5,30.0
+Expanding from 1990,Sharpe,2016,13.5,27.5
+Expanding from 1990,Calmar,2016,13.0,27.5
+Expanding from 1990,Ulcer performance index,2016,13.5,27.0
+Expanding from 1990,Return / CDaR95,2016,13.5,27.5
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2016,14.5,27.5
+Expanding from 1990,Sharpe,2017,13.5,27.5
+Expanding from 1990,Calmar,2017,13.0,27.5
+Expanding from 1990,Ulcer performance index,2017,13.5,27.0
+Expanding from 1990,Return / CDaR95,2017,13.0,27.5
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2017,15.0,28.0
+Expanding from 1990,Sharpe,2018,13.5,27.5
+Expanding from 1990,Calmar,2018,13.0,27.5
+Expanding from 1990,Ulcer performance index,2018,13.0,27.0
+Expanding from 1990,Return / CDaR95,2018,13.0,27.5
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2018,15.0,28.0
+Expanding from 1990,Sharpe,2019,13.5,24.0
+Expanding from 1990,Calmar,2019,14.5,24.0
+Expanding from 1990,Ulcer performance index,2019,13.5,27.0
+Expanding from 1990,Return / CDaR95,2019,13.5,27.5
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2019,14.5,24.0
+Expanding from 1990,Sharpe,2020,13.5,24.0
+Expanding from 1990,Calmar,2020,14.5,24.0
+Expanding from 1990,Ulcer performance index,2020,14.0,24.0
+Expanding from 1990,Return / CDaR95,2020,14.5,24.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2020,13.5,28.0
+Expanding from 1990,Sharpe,2021,13.5,24.0
+Expanding from 1990,Calmar,2021,14.5,24.0
+Expanding from 1990,Ulcer performance index,2021,14.5,24.0
+Expanding from 1990,Return / CDaR95,2021,14.5,24.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2021,15.0,24.5
+Expanding from 1990,Sharpe,2022,13.5,24.0
+Expanding from 1990,Calmar,2022,15.0,24.0
+Expanding from 1990,Ulcer performance index,2022,14.5,24.0
+Expanding from 1990,Return / CDaR95,2022,14.5,24.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2022,19.5,24.0
+Expanding from 1990,Sharpe,2023,13.5,24.0
+Expanding from 1990,Calmar,2023,15.0,24.0
+Expanding from 1990,Ulcer performance index,2023,14.5,24.0
+Expanding from 1990,Return / CDaR95,2023,14.5,24.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2023,16.0,25.0
+Expanding from 1990,Sharpe,2024,13.5,24.0
+Expanding from 1990,Calmar,2024,15.0,24.0
+Expanding from 1990,Ulcer performance index,2024,14.5,24.0
+Expanding from 1990,Return / CDaR95,2024,14.5,24.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2024,16.0,25.0
+Expanding from 1990,Sharpe,2025,13.5,24.0
+Expanding from 1990,Calmar,2025,15.0,24.0
+Expanding from 1990,Ulcer performance index,2025,15.0,24.0
+Expanding from 1990,Return / CDaR95,2025,15.0,24.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2025,16.0,25.0
+Expanding from 1990,Sharpe,2026,13.5,24.0
+Expanding from 1990,Calmar,2026,15.0,24.0
+Expanding from 1990,Ulcer performance index,2026,15.0,24.0
+Expanding from 1990,Return / CDaR95,2026,15.0,24.0
+Expanding from 1990,"Max CAGR, MaxDD within 20%",2026,16.0,25.0
+Rolling 15 years,Sharpe,2000,13.5,23.5
+Rolling 15 years,Calmar,2000,15.0,23.5
+Rolling 15 years,Ulcer performance index,2000,13.5,24.0
+Rolling 15 years,Return / CDaR95,2000,15.0,23.5
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2000,30.0,45.0
+Rolling 15 years,Sharpe,2001,13.5,23.5
+Rolling 15 years,Calmar,2001,15.0,23.5
+Rolling 15 years,Ulcer performance index,2001,13.5,24.0
+Rolling 15 years,Return / CDaR95,2001,15.0,23.5
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2001,30.0,45.0
+Rolling 15 years,Sharpe,2002,13.5,23.5
+Rolling 15 years,Calmar,2002,15.0,23.5
+Rolling 15 years,Ulcer performance index,2002,13.5,24.0
+Rolling 15 years,Return / CDaR95,2002,15.0,23.5
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2002,16.0,45.0
+Rolling 15 years,Sharpe,2003,13.5,23.5
+Rolling 15 years,Calmar,2003,15.0,23.5
+Rolling 15 years,Ulcer performance index,2003,13.5,24.0
+Rolling 15 years,Return / CDaR95,2003,15.0,23.5
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2003,16.0,45.0
+Rolling 15 years,Sharpe,2004,13.5,23.5
+Rolling 15 years,Calmar,2004,15.5,23.5
+Rolling 15 years,Ulcer performance index,2004,13.5,24.0
+Rolling 15 years,Return / CDaR95,2004,15.0,23.5
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2004,16.5,45.0
+Rolling 15 years,Sharpe,2005,13.5,23.5
+Rolling 15 years,Calmar,2005,15.5,23.5
+Rolling 15 years,Ulcer performance index,2005,13.5,24.0
+Rolling 15 years,Return / CDaR95,2005,13.5,24.5
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2005,16.5,45.0
+Rolling 15 years,Sharpe,2006,13.5,23.5
+Rolling 15 years,Calmar,2006,15.5,23.5
+Rolling 15 years,Ulcer performance index,2006,15.0,23.5
+Rolling 15 years,Return / CDaR95,2006,15.5,23.5
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2006,16.5,45.0
+Rolling 15 years,Sharpe,2007,13.0,24.5
+Rolling 15 years,Calmar,2007,15.5,24.0
+Rolling 15 years,Ulcer performance index,2007,13.5,24.5
+Rolling 15 years,Return / CDaR95,2007,14.0,25.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2007,16.5,45.0
+Rolling 15 years,Sharpe,2008,15.0,23.5
+Rolling 15 years,Calmar,2008,15.0,24.0
+Rolling 15 years,Ulcer performance index,2008,15.0,24.0
+Rolling 15 years,Return / CDaR95,2008,15.0,24.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2008,16.5,45.0
+Rolling 15 years,Sharpe,2009,14.0,23.5
+Rolling 15 years,Calmar,2009,15.0,24.0
+Rolling 15 years,Ulcer performance index,2009,15.0,23.5
+Rolling 15 years,Return / CDaR95,2009,15.0,24.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2009,15.0,24.0
+Rolling 15 years,Sharpe,2010,13.0,23.5
+Rolling 15 years,Calmar,2010,15.0,24.5
+Rolling 15 years,Ulcer performance index,2010,14.0,23.5
+Rolling 15 years,Return / CDaR95,2010,15.0,24.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2010,15.0,24.0
+Rolling 15 years,Sharpe,2011,14.0,23.5
+Rolling 15 years,Calmar,2011,15.0,23.5
+Rolling 15 years,Ulcer performance index,2011,14.0,23.5
+Rolling 15 years,Return / CDaR95,2011,14.0,24.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2011,15.0,24.0
+Rolling 15 years,Sharpe,2012,13.5,23.5
+Rolling 15 years,Calmar,2012,14.5,24.0
+Rolling 15 years,Ulcer performance index,2012,13.5,24.0
+Rolling 15 years,Return / CDaR95,2012,13.5,24.5
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2012,15.0,24.0
+Rolling 15 years,Sharpe,2013,13.0,25.0
+Rolling 15 years,Calmar,2013,13.0,25.0
+Rolling 15 years,Ulcer performance index,2013,13.0,24.0
+Rolling 15 years,Return / CDaR95,2013,13.0,25.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2013,14.0,27.0
+Rolling 15 years,Sharpe,2014,13.5,25.0
+Rolling 15 years,Calmar,2014,13.0,25.0
+Rolling 15 years,Ulcer performance index,2014,13.0,24.0
+Rolling 15 years,Return / CDaR95,2014,13.0,25.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2014,14.5,25.5
+Rolling 15 years,Sharpe,2015,13.5,27.5
+Rolling 15 years,Calmar,2015,13.0,27.5
+Rolling 15 years,Ulcer performance index,2015,13.5,27.0
+Rolling 15 years,Return / CDaR95,2015,13.0,27.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2015,14.5,30.0
+Rolling 15 years,Sharpe,2016,13.5,27.5
+Rolling 15 years,Calmar,2016,13.5,27.5
+Rolling 15 years,Ulcer performance index,2016,13.5,27.0
+Rolling 15 years,Return / CDaR95,2016,13.5,27.5
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2016,14.5,27.5
+Rolling 15 years,Sharpe,2017,13.5,27.5
+Rolling 15 years,Calmar,2017,13.0,27.5
+Rolling 15 years,Ulcer performance index,2017,13.5,27.5
+Rolling 15 years,Return / CDaR95,2017,13.0,27.5
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2017,20.0,24.0
+Rolling 15 years,Sharpe,2018,24.5,35.0
+Rolling 15 years,Calmar,2018,30.0,35.0
+Rolling 15 years,Ulcer performance index,2018,30.0,42.0
+Rolling 15 years,Return / CDaR95,2018,30.0,35.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2018,20.0,24.0
+Rolling 15 years,Sharpe,2019,30.0,42.0
+Rolling 15 years,Calmar,2019,30.0,35.0
+Rolling 15 years,Ulcer performance index,2019,10.0,10.0
+Rolling 15 years,Return / CDaR95,2019,13.0,27.5
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2019,20.0,24.0
+Rolling 15 years,Sharpe,2020,24.5,35.0
+Rolling 15 years,Calmar,2020,30.0,35.0
+Rolling 15 years,Ulcer performance index,2020,10.0,10.0
+Rolling 15 years,Return / CDaR95,2020,30.0,35.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2020,20.0,24.0
+Rolling 15 years,Sharpe,2021,30.0,43.0
+Rolling 15 years,Calmar,2021,30.0,35.0
+Rolling 15 years,Ulcer performance index,2021,10.5,13.5
+Rolling 15 years,Return / CDaR95,2021,10.5,13.5
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2021,20.0,24.0
+Rolling 15 years,Sharpe,2022,30.0,43.0
+Rolling 15 years,Calmar,2022,30.0,35.0
+Rolling 15 years,Ulcer performance index,2022,10.0,10.0
+Rolling 15 years,Return / CDaR95,2022,10.0,10.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2022,20.0,24.0
+Rolling 15 years,Sharpe,2023,30.0,43.0
+Rolling 15 years,Calmar,2023,10.5,13.5
+Rolling 15 years,Ulcer performance index,2023,10.0,10.0
+Rolling 15 years,Return / CDaR95,2023,10.0,10.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2023,20.0,23.5
+Rolling 15 years,Sharpe,2024,30.0,43.0
+Rolling 15 years,Calmar,2024,30.0,43.0
+Rolling 15 years,Ulcer performance index,2024,10.0,10.0
+Rolling 15 years,Return / CDaR95,2024,10.0,10.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2024,23.5,27.0
+Rolling 15 years,Sharpe,2025,30.0,43.0
+Rolling 15 years,Calmar,2025,30.0,43.0
+Rolling 15 years,Ulcer performance index,2025,10.0,10.0
+Rolling 15 years,Return / CDaR95,2025,10.0,10.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2025,23.5,27.0
+Rolling 15 years,Sharpe,2026,30.0,43.0
+Rolling 15 years,Calmar,2026,30.0,43.0
+Rolling 15 years,Ulcer performance index,2026,10.0,10.0
+Rolling 15 years,Return / CDaR95,2026,10.0,10.0
+Rolling 15 years,"Max CAGR, MaxDD within 20%",2026,23.5,27.0
+Rolling 10 years,Sharpe,2000,13.5,23.5
+Rolling 10 years,Calmar,2000,15.0,23.5
+Rolling 10 years,Ulcer performance index,2000,13.5,24.0
+Rolling 10 years,Return / CDaR95,2000,15.0,23.5
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2000,30.0,45.0
+Rolling 10 years,Sharpe,2001,13.5,23.5
+Rolling 10 years,Calmar,2001,15.5,23.5
+Rolling 10 years,Ulcer performance index,2001,15.0,23.5
+Rolling 10 years,Return / CDaR95,2001,15.5,23.5
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2001,30.0,45.0
+Rolling 10 years,Sharpe,2002,12.5,23.5
+Rolling 10 years,Calmar,2002,14.5,23.5
+Rolling 10 years,Ulcer performance index,2002,15.0,23.5
+Rolling 10 years,Return / CDaR95,2002,15.0,23.5
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2002,13.5,45.0
+Rolling 10 years,Sharpe,2003,15.0,23.5
+Rolling 10 years,Calmar,2003,15.0,23.5
+Rolling 10 years,Ulcer performance index,2003,15.0,23.5
+Rolling 10 years,Return / CDaR95,2003,15.0,23.5
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2003,12.5,45.0
+Rolling 10 years,Sharpe,2004,15.0,23.5
+Rolling 10 years,Calmar,2004,15.5,23.5
+Rolling 10 years,Ulcer performance index,2004,15.0,23.5
+Rolling 10 years,Return / CDaR95,2004,15.5,23.5
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2004,16.5,45.0
+Rolling 10 years,Sharpe,2005,13.0,23.5
+Rolling 10 years,Calmar,2005,13.5,13.5
+Rolling 10 years,Ulcer performance index,2005,13.5,13.5
+Rolling 10 years,Return / CDaR95,2005,13.5,13.5
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2005,16.5,45.0
+Rolling 10 years,Sharpe,2006,13.0,23.5
+Rolling 10 years,Calmar,2006,15.5,23.5
+Rolling 10 years,Ulcer performance index,2006,10.0,24.0
+Rolling 10 years,Return / CDaR95,2006,14.0,23.5
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2006,16.5,45.0
+Rolling 10 years,Sharpe,2007,14.0,24.0
+Rolling 10 years,Calmar,2007,15.5,24.0
+Rolling 10 years,Ulcer performance index,2007,13.0,24.5
+Rolling 10 years,Return / CDaR95,2007,14.0,25.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2007,16.5,45.0
+Rolling 10 years,Sharpe,2008,15.0,25.0
+Rolling 10 years,Calmar,2008,15.0,25.0
+Rolling 10 years,Ulcer performance index,2008,14.0,32.0
+Rolling 10 years,Return / CDaR95,2008,15.0,25.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2008,16.5,45.0
+Rolling 10 years,Sharpe,2009,15.0,25.0
+Rolling 10 years,Calmar,2009,15.0,25.0
+Rolling 10 years,Ulcer performance index,2009,15.0,24.0
+Rolling 10 years,Return / CDaR95,2009,15.0,25.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2009,16.0,27.0
+Rolling 10 years,Sharpe,2010,15.0,25.0
+Rolling 10 years,Calmar,2010,15.0,25.0
+Rolling 10 years,Ulcer performance index,2010,15.0,24.0
+Rolling 10 years,Return / CDaR95,2010,15.0,25.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2010,16.0,27.0
+Rolling 10 years,Sharpe,2011,17.0,19.5
+Rolling 10 years,Calmar,2011,14.5,25.0
+Rolling 10 years,Ulcer performance index,2011,14.0,24.0
+Rolling 10 years,Return / CDaR95,2011,14.0,25.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2011,17.0,20.0
+Rolling 10 years,Sharpe,2012,13.5,25.0
+Rolling 10 years,Calmar,2012,13.5,25.0
+Rolling 10 years,Ulcer performance index,2012,14.0,24.0
+Rolling 10 years,Return / CDaR95,2012,13.5,25.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2012,20.5,24.0
+Rolling 10 years,Sharpe,2013,30.0,36.0
+Rolling 10 years,Calmar,2013,30.0,35.0
+Rolling 10 years,Ulcer performance index,2013,30.0,36.0
+Rolling 10 years,Return / CDaR95,2013,30.0,35.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2013,21.0,23.5
+Rolling 10 years,Sharpe,2014,13.5,25.0
+Rolling 10 years,Calmar,2014,13.0,25.0
+Rolling 10 years,Ulcer performance index,2014,13.0,24.0
+Rolling 10 years,Return / CDaR95,2014,13.0,25.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2014,20.5,24.0
+Rolling 10 years,Sharpe,2015,13.5,27.5
+Rolling 10 years,Calmar,2015,13.0,27.5
+Rolling 10 years,Ulcer performance index,2015,13.5,27.0
+Rolling 10 years,Return / CDaR95,2015,13.0,27.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2015,15.5,31.0
+Rolling 10 years,Sharpe,2016,30.0,42.0
+Rolling 10 years,Calmar,2016,13.0,27.5
+Rolling 10 years,Ulcer performance index,2016,13.5,27.0
+Rolling 10 years,Return / CDaR95,2016,13.5,27.5
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2016,14.5,27.5
+Rolling 10 years,Sharpe,2017,30.0,42.0
+Rolling 10 years,Calmar,2017,24.5,35.0
+Rolling 10 years,Ulcer performance index,2017,30.0,42.0
+Rolling 10 years,Return / CDaR95,2017,24.5,35.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2017,14.0,27.5
+Rolling 10 years,Sharpe,2018,13.0,27.5
+Rolling 10 years,Calmar,2018,24.5,35.0
+Rolling 10 years,Ulcer performance index,2018,10.0,17.5
+Rolling 10 years,Return / CDaR95,2018,10.0,17.5
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2018,29.5,36.0
+Rolling 10 years,Sharpe,2019,30.0,42.0
+Rolling 10 years,Calmar,2019,10.5,13.5
+Rolling 10 years,Ulcer performance index,2019,10.0,10.0
+Rolling 10 years,Return / CDaR95,2019,10.0,10.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2019,30.0,42.0
+Rolling 10 years,Sharpe,2020,23.5,38.5
+Rolling 10 years,Calmar,2020,10.5,13.5
+Rolling 10 years,Ulcer performance index,2020,10.0,10.0
+Rolling 10 years,Return / CDaR95,2020,10.0,10.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2020,30.0,42.0
+Rolling 10 years,Sharpe,2021,24.5,24.5
+Rolling 10 years,Calmar,2021,29.5,43.0
+Rolling 10 years,Ulcer performance index,2021,10.0,10.0
+Rolling 10 years,Return / CDaR95,2021,10.0,10.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2021,29.5,42.0
+Rolling 10 years,Sharpe,2022,30.0,43.0
+Rolling 10 years,Calmar,2022,29.0,43.0
+Rolling 10 years,Ulcer performance index,2022,10.0,10.0
+Rolling 10 years,Return / CDaR95,2022,10.0,10.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2022,30.0,42.0
+Rolling 10 years,Sharpe,2023,29.0,43.0
+Rolling 10 years,Calmar,2023,10.5,13.5
+Rolling 10 years,Ulcer performance index,2023,10.0,10.0
+Rolling 10 years,Return / CDaR95,2023,10.0,10.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2023,23.5,27.0
+Rolling 10 years,Sharpe,2024,10.5,13.5
+Rolling 10 years,Calmar,2024,10.5,13.5
+Rolling 10 years,Ulcer performance index,2024,10.0,10.0
+Rolling 10 years,Return / CDaR95,2024,10.0,10.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2024,23.5,27.0
+Rolling 10 years,Sharpe,2025,29.0,43.0
+Rolling 10 years,Calmar,2025,10.0,11.5
+Rolling 10 years,Ulcer performance index,2025,10.0,10.0
+Rolling 10 years,Return / CDaR95,2025,10.0,10.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2025,23.5,27.0
+Rolling 10 years,Sharpe,2026,30.0,43.0
+Rolling 10 years,Calmar,2026,10.0,11.5
+Rolling 10 years,Ulcer performance index,2026,10.0,10.0
+Rolling 10 years,Return / CDaR95,2026,10.0,10.0
+Rolling 10 years,"Max CAGR, MaxDD within 20%",2026,23.5,27.0
+Rolling 5 years,Sharpe,2000,12.5,23.5
+Rolling 5 years,Calmar,2000,13.5,13.5
+Rolling 5 years,Ulcer performance index,2000,13.5,13.5
+Rolling 5 years,Return / CDaR95,2000,13.5,13.5
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2000,30.0,45.0
+Rolling 5 years,Sharpe,2001,13.0,23.5
+Rolling 5 years,Calmar,2001,11.0,12.5
+Rolling 5 years,Ulcer performance index,2001,11.0,12.5
+Rolling 5 years,Return / CDaR95,2001,11.0,12.5
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2001,30.0,45.0
+Rolling 5 years,Sharpe,2002,11.5,23.5
+Rolling 5 years,Calmar,2002,11.5,23.5
+Rolling 5 years,Ulcer performance index,2002,11.5,23.5
+Rolling 5 years,Return / CDaR95,2002,11.5,23.5
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2002,16.5,45.0
+Rolling 5 years,Sharpe,2003,10.0,45.0
+Rolling 5 years,Calmar,2003,10.0,45.0
+Rolling 5 years,Ulcer performance index,2003,10.0,45.0
+Rolling 5 years,Return / CDaR95,2003,15.5,45.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2003,15.5,45.0
+Rolling 5 years,Sharpe,2004,16.0,19.5
+Rolling 5 years,Calmar,2004,16.0,16.0
+Rolling 5 years,Ulcer performance index,2004,16.0,16.0
+Rolling 5 years,Return / CDaR95,2004,16.0,20.5
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2004,16.5,33.0
+Rolling 5 years,Sharpe,2005,13.0,20.5
+Rolling 5 years,Calmar,2005,13.0,13.0
+Rolling 5 years,Ulcer performance index,2005,13.0,13.0
+Rolling 5 years,Return / CDaR95,2005,11.5,13.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2005,16.5,33.0
+Rolling 5 years,Sharpe,2006,16.5,23.0
+Rolling 5 years,Calmar,2006,16.5,23.0
+Rolling 5 years,Ulcer performance index,2006,16.0,23.0
+Rolling 5 years,Return / CDaR95,2006,16.5,23.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2006,17.5,23.5
+Rolling 5 years,Sharpe,2007,16.0,25.0
+Rolling 5 years,Calmar,2007,16.0,25.0
+Rolling 5 years,Ulcer performance index,2007,16.0,25.0
+Rolling 5 years,Return / CDaR95,2007,16.0,25.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2007,23.0,25.5
+Rolling 5 years,Sharpe,2008,23.0,36.0
+Rolling 5 years,Calmar,2008,28.5,33.0
+Rolling 5 years,Ulcer performance index,2008,22.0,32.5
+Rolling 5 years,Return / CDaR95,2008,22.0,32.5
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2008,30.0,35.0
+Rolling 5 years,Sharpe,2009,14.0,25.0
+Rolling 5 years,Calmar,2009,15.0,25.0
+Rolling 5 years,Ulcer performance index,2009,14.0,25.0
+Rolling 5 years,Return / CDaR95,2009,15.0,25.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2009,15.0,25.0
+Rolling 5 years,Sharpe,2010,11.5,25.0
+Rolling 5 years,Calmar,2010,14.0,25.0
+Rolling 5 years,Ulcer performance index,2010,15.0,24.0
+Rolling 5 years,Return / CDaR95,2010,13.0,25.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2010,13.0,25.0
+Rolling 5 years,Sharpe,2011,24.5,35.0
+Rolling 5 years,Calmar,2011,12.5,16.5
+Rolling 5 years,Ulcer performance index,2011,12.5,17.0
+Rolling 5 years,Return / CDaR95,2011,14.5,25.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2011,14.5,25.0
+Rolling 5 years,Sharpe,2012,30.0,36.0
+Rolling 5 years,Calmar,2012,30.0,36.0
+Rolling 5 years,Ulcer performance index,2012,13.5,17.5
+Rolling 5 years,Return / CDaR95,2012,13.5,17.5
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2012,10.0,22.0
+Rolling 5 years,Sharpe,2013,30.0,36.0
+Rolling 5 years,Calmar,2013,30.0,36.0
+Rolling 5 years,Ulcer performance index,2013,30.0,36.0
+Rolling 5 years,Return / CDaR95,2013,30.0,36.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2013,29.5,36.0
+Rolling 5 years,Sharpe,2014,24.5,36.0
+Rolling 5 years,Calmar,2014,30.0,38.0
+Rolling 5 years,Ulcer performance index,2014,13.0,24.0
+Rolling 5 years,Return / CDaR95,2014,13.0,24.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2014,30.0,38.0
+Rolling 5 years,Sharpe,2015,22.5,30.5
+Rolling 5 years,Calmar,2015,23.5,23.5
+Rolling 5 years,Ulcer performance index,2015,13.0,27.5
+Rolling 5 years,Return / CDaR95,2015,13.0,27.5
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2015,25.0,37.5
+Rolling 5 years,Sharpe,2016,24.5,30.5
+Rolling 5 years,Calmar,2016,13.5,42.0
+Rolling 5 years,Ulcer performance index,2016,13.5,42.0
+Rolling 5 years,Return / CDaR95,2016,13.5,42.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2016,28.5,42.0
+Rolling 5 years,Sharpe,2017,27.5,42.0
+Rolling 5 years,Calmar,2017,26.0,42.0
+Rolling 5 years,Ulcer performance index,2017,23.5,42.0
+Rolling 5 years,Return / CDaR95,2017,23.0,42.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2017,24.0,42.0
+Rolling 5 years,Sharpe,2018,16.5,42.0
+Rolling 5 years,Calmar,2018,19.0,42.0
+Rolling 5 years,Ulcer performance index,2018,10.0,42.0
+Rolling 5 years,Return / CDaR95,2018,10.0,42.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2018,20.5,42.0
+Rolling 5 years,Sharpe,2019,10.5,13.5
+Rolling 5 years,Calmar,2019,10.5,13.5
+Rolling 5 years,Ulcer performance index,2019,10.0,10.0
+Rolling 5 years,Return / CDaR95,2019,10.0,10.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2019,18.5,42.0
+Rolling 5 years,Sharpe,2020,10.5,13.5
+Rolling 5 years,Calmar,2020,10.0,11.5
+Rolling 5 years,Ulcer performance index,2020,10.0,10.0
+Rolling 5 years,Return / CDaR95,2020,10.0,10.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2020,18.0,42.0
+Rolling 5 years,Sharpe,2021,10.5,13.5
+Rolling 5 years,Calmar,2021,10.0,11.5
+Rolling 5 years,Ulcer performance index,2021,10.0,10.0
+Rolling 5 years,Return / CDaR95,2021,10.0,10.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2021,30.0,42.0
+Rolling 5 years,Sharpe,2022,30.0,39.0
+Rolling 5 years,Calmar,2022,10.0,11.5
+Rolling 5 years,Ulcer performance index,2022,10.0,10.0
+Rolling 5 years,Return / CDaR95,2022,10.0,10.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2022,30.0,42.0
+Rolling 5 years,Sharpe,2023,10.0,11.5
+Rolling 5 years,Calmar,2023,10.0,11.0
+Rolling 5 years,Ulcer performance index,2023,10.0,11.0
+Rolling 5 years,Return / CDaR95,2023,10.0,11.0
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2023,23.5,27.0
+Rolling 5 years,Sharpe,2024,16.5,26.5
+Rolling 5 years,Calmar,2024,16.5,26.5
+Rolling 5 years,Ulcer performance index,2024,29.0,43.0
+Rolling 5 years,Return / CDaR95,2024,16.5,26.5
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2024,23.5,27.0
+Rolling 5 years,Sharpe,2025,29.0,43.0
+Rolling 5 years,Calmar,2025,13.5,15.5
+Rolling 5 years,Ulcer performance index,2025,13.0,15.5
+Rolling 5 years,Return / CDaR95,2025,13.5,15.5
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2025,23.5,27.0
+Rolling 5 years,Sharpe,2026,30.0,38.5
+Rolling 5 years,Calmar,2026,12.0,15.5
+Rolling 5 years,Ulcer performance index,2026,12.0,15.5
+Rolling 5 years,Return / CDaR95,2026,12.0,15.5
+Rolling 5 years,"Max CAGR, MaxDD within 20%",2026,19.5,32.5

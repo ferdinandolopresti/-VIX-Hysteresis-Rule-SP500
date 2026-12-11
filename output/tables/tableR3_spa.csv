@@ -1,0 +1,10 @@
+sample,criterion,K,t_spa,p_rc,p_spa_c,p_spa_l,p_spa_u,best_rule
+1990-2026,Sharpe difference vs buy & hold,2097,0.8147890186858022,0.895,0.877,0.699,0.878,grid 30.0/45.0
+1990-2026,Excess return vs vol-matched index,2097,0.9459820677879428,0.881,0.859,0.676,0.863,grid 30.0/45.0
+1990-2026,Excess return vs exposure-matched static mix,2097,2.776379606875221,0.246,0.118,0.062,0.119,variant D
+1995-2026,Sharpe difference vs buy & hold,2145,0.9561166087418456,0.844,0.872,0.698,0.874,grid 14.0/24.0
+1995-2026,Excess return vs vol-matched index,2145,0.9693849208044589,0.871,0.889,0.704,0.893,grid 14.0/24.0
+1995-2026,Excess return vs exposure-matched static mix,2145,2.7577823296752433,0.248,0.156,0.11,0.156,variant D
+2008-2026,Sharpe difference vs buy & hold,2148,1.3097189357646013,0.855,0.686,0.508,0.692,grid 30.0/42.0
+2008-2026,Excess return vs vol-matched index,2148,1.4940563276880927,0.685,0.639,0.449,0.653,grid 30.0/42.0
+2008-2026,Excess return vs exposure-matched static mix,2148,1.9565338307277778,0.446,0.438,0.319,0.439,pct 252d 0.4/0.6
